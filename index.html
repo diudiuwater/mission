@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人员数据看板</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 28px;
+            color: #667eea;
+            margin-bottom: 40px;
+            font-weight: 600;
+        }
+
+        .data-section {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .main-data {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px 60px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+
+        .data-label {
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        .data-value {
+            font-size: 72px;
+            font-weight: bold;
+            color: white;
+            margin-bottom: 10px;
+            text-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .data-unit {
+            font-size: 28px;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .trend-section {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .trend-badge {
+            background: #fee2e2;
+            color: #dc2626;
+            padding: 12px 24px;
+            border-radius: 30px;
+            font-size: 18px;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .trend-badge .arrow {
+            font-size: 22px;
+            color: #dc2626;
+        }
+
+        .trend-label {
+            font-size: 16px;
+            color: #6b7280;
+            font-weight: 500;
+        }
+
+        .divider {
+            width: 60%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #e5e7eb, transparent);
+            margin: 20px auto;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 14px;
+            color: #9ca3af;
+        }
+
+        /* 响应式 */
+        @media (max-width: 600px) {
+            .card {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            .main-data {
+                padding: 30px 40px;
+            }
+
+            .data-value {
+                font-size: 56px;
+            }
+
+            .trend-badge {
+                font-size: 16px;
+                padding: 10px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>📊 2025年正编人数统计</h1>
+
+            <div class="data-section">
+                <div class="main-data">
+                    <div class="data-label">正编人数</div>
+                    <div class="data-value">1,154</div>
+                    <div class="data-unit">人</div>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="trend-section">
+                    <div class="trend-badge">
+                        <span class="arrow">↓</span>
+                        <span>同比减少 12%</span>
+                    </div>
+                </div>
+                <div class="trend-label">与2024年相比</div>
+            </div>
+
+            <div class="footer">
+                数据更新时间: 2025年3月
+            </div>
+        </div>
+    </div>
+</body>
+</html>
